@@ -1,0 +1,134 @@
+<BODY>
+body
+{
+	background-color: black;
+	margin:0;
+	font-family: Arial, sans-serif;
+}
+ #kontener
+ { width:1000px;
+ margin: 0 auto;
+ background-color:white;
+	 
+ }
+ 
+ #logo
+ { width:1000px;
+   height:130px;
+   background-image:url;
+   background-color:#0B78B3;
+   position: relative;
+	 
+	 
+ }
+ 
+ .nawigacja_top{
+	 position:absolute;
+	 bottom:10px;
+	 right:20px;
+ }
+ 
+ .topMenu{
+	 margin-left:15px;
+	 text-decoration:none;
+	 color:white;
+	 font-weight:bold;
+	 background: #003962;
+	 padding:5px;
+ }
+ 
+ #Pasek1{
+	 height:25px;
+	 background-color:#003962;
+	 display:flex;
+	 justify-content: space-around;
+ }
+ 
+ 
+ .Menu{
+	 color:white;
+	 font-size:12px;
+	 line-height:25px;
+	 cursor:pointer;
+	 
+ }
+ 
+ .glowny_content{
+	 display:flex;
+ }
+ 
+ #Menu_pion{
+	 width:200px;
+	 min-height:350px;
+	 background-color:#0B78B3;
+	 padding:10px;
+ }
+ 
+ .txtWhite{
+	 color:black;
+	 font-weight:bold;
+	 font-size:20px;
+	 margin:10px 0;
+	 text-align:center;
+ }
+ 
+ 
+ .leMenu{
+	 background-color:#ffffff;
+	 margin:2px 0;
+	 padding:5px;
+	 font-size:13px;
+	 color:#333;
+ }
+ 
+ .bok{
+	 text-decoration:none;
+ }
+ 
+ #Tresc{
+	 width:780px;
+	 padding:10px;
+	 min-height:350px;
+	 background-color:#ffffff;
+ }
+ 
+ #Pasek2{
+	 height:100px;
+	 background-color:#003962;
+	 display:flex;
+	 align-items:center;
+	 justify-content: space-around;
+ }
+ 
+ .Fot{
+	 width:80px;
+	 height:60px;
+	 border:2px solid white;
+ }
+ 
+ #Stopka{
+	 background-color:#333;
+	 color:white;
+	 text-align:center;
+	 padding:10px;
+	 clear:both;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
